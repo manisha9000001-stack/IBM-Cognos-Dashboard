@@ -20,6 +20,17 @@ This project explores developer survey responses in three areas: current technol
 - **Future Technology Trends:** wanted languages, databases, platforms, and frameworks.
 - **Developer Demographics:** age, education, geography, and education by age band.
 
+## My IBM Cognos Dashboards
+ 
+### 1. Current Technology Usage
+![Current Technology Usage](dashboard-current.png)
+ 
+### 2. Future Technology Trends
+![Future Technology Trends](dashboard-future.png)
+ 
+### 3. Developer Demographics
+![Developer Demographics](dashboard-demographics.png)
+
 ## Key observations
 
 - The capstone presentation calls out JavaScript, SQL, TypeScript, HTML/CSS, and Python in current language usage.
